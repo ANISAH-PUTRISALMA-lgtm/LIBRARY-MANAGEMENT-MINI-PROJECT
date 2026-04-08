@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-LIT 10 - Perpustakaan Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>E-LIT 10</h1>
+            <p>Sistem Peminjaman Buku SMK Negeri 10 Semarang</p>
+        </header>
+
+        <!-- Form Input -->
+        <section class="form-section">
+            <div class="card">
+                <h3>Form Peminjaman Baru</h3>
+                <div class="input-form">
+                    <input type="text" id="nisSiswa" placeholder="Masukkan NIS">
+                    <input type="text" id="namaSiswa" placeholder="Nama Lengkap Siswa">
+                    <input type="text" id="judulBuku" placeholder="Judul Buku">
+                    <input type="number" id="durasiPinjam" placeholder="Durasi (Hari)">
+                    <button onclick="simpanData()" id="btnSimpan">Tambah ke Daftar Pinjam</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabel & Pencarian -->
+        <section class="data-section">
+            <div class="card">
+                <div class="table-header">
+                    <h3>Data Peminjaman Aktif</h3>
+                    <input type="text" id="searchBar" onkeyup="cariData()" placeholder="Cari NIS atau Nama...">
+                </div>
+                
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Waktu Pinjam</th>
+                                <th>Identitas Siswa</th>
+                                <th>Informasi Buku</th>
+                                <th>Status</th>
+                                <th>Aksi Pustakawan</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabelBody">
+                            <!-- Data akan diisi oleh JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
